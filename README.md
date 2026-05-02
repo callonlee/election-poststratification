@@ -22,6 +22,8 @@ consistent with the overrepresentation of older, more Conservative-leaning respo
 in the online survey. The NDP estimate increased after adjustment, consistent with the
 underrepresentation of younger, NDP-leaning respondents. These shifts are directionally
 coherent with documented demographic alignments in Canadian federal politics.
+The largest modeled shift was a 4.2 percentage point change between the raw CES
+estimate and the post-stratified estimate.
 
 ## Methods
 

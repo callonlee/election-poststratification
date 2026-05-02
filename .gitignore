@@ -1,0 +1,8 @@
+# Raw data files are intentionally excluded from the public repository.
+*.csv
+
+# R session and workspace artifacts
+.RData
+.Rhistory
+.Rproj.user/
+*.Rproj
